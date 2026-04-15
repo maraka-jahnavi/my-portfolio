@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            background: #222;
+            color: #fff;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        /* Hero Section (NEW COLOR) */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, #8e2de2, #ff6a88);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .hero-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        .hero-text {
+            max-width: 500px;
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            border: none;
+            background: #222;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .hero-image img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #10b3b3;
+            margin-bottom: 20px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .skill {
+            background: #222;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 20px;
+        }
+
+        .skill:hover {
+            background: #10b3b3;
+        }
+
+        .projects {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .project-card {
+            width: 250px;
+            padding: 20px;
+            border-radius: 8px;
+            background: #f5f5f5;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: scale(1.05);
+        }
+
+        .certifications {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .cert-card {
+            width: 260px;
+            padding: 20px;
+            background: #f5f5f5;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .contact p {
+            margin: 8px 0;
+        }
+
+        .contact span {
+            color: black;
+            font-weight: bold;
+        }
+
+        .contact a {
+            color: #10b3b3;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .hero-text h1 {
+                font-size: 36px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .hero-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h2>MyPortfolio</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="home">
+    <div class="hero-container">
+        <div class="hero-text">
+            <h1>Hello, I'm Jahnavi Reddy</h1>
+            <p>B.Tech Computer Science Student.Aspiring Full Stack Java Developer.|HTML|CSS|JAVA|Python|DSA|GIT and Github. </p>
+            <button onclick="location.href='#projects'">View My Work</button>
+        </div>
+
+        <div class="hero-image">
+            <img src="C:\Users\jahnavireddy\Documents\jahnavireddy.jpeg">
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hi, I’m Jahnavi Reddy, a passionate and dedicated Computer Science student.
+        I have a strong interest in Java, Data Structures and Algorithms (DSA), and Full Stack Java Development.
+        I enjoy working with technologies like HTML, CSS, and Java to build clean and user-friendly web applications.
+        I am constantly improving my problem-solving skills by practicing DSA and exploring real-world coding challenges.
+        I am a quick learner, self-motivated, and always eager to learn new technologies.
+        My goal is to become a skilled full stack developer and contribute to impactful software projects.
+        I believe in continuous learning, consistency, and growing through practical experience.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill">C</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Java</div>
+        <div class="skill">Python</div>
+        <div class="skill">DSA with Java</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>Personal portfolio using HTML and CSS.</p>
+            <p>Photography portfolio using HTML, CSS, Javascript and Bootstrap</p>
+        </div>
+    </div>
+</section>
+
+<section id="certifications">
+    <h2>Certifications</h2>
+    <div class="certifications">
+        <div class="cert-card">
+                <h3>Web Development</h3>
+                <p>HTML, CSS & JavaScript</p>
+                <p><strong>Platform:</strong> Coursera</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>Database Management System</h3>
+                <p>Introduction to Database Management System</p>
+                <p><strong>Platform:</strong> NPTEL</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>AI Skills</h3>
+                <p>AI Skills Passport by EY</p>
+                <p><strong>Platform:</strong> Microsoft</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>Java Programming</h3>
+                <p>Java Fundamentals Course For Beginners</p>
+                <p><strong>Platform:</strong> IEEE</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>Python Programming</h3>
+                <p>Assignment completion of Python Programming</p>
+                <p><strong>Platform:</strong> Gnanavasi Technology</p>
+            </div>
+
+            <div class="cert-card">
+                <h3>Ratan Tata Innovation Hub</h3>
+                <p>Certified with foundational knowledge in retail technology, innovation trends</p>
+                <p><strong>Platform:</strong> JNTUA Anantapuram</p>
+            </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+
+    <p><span>Email:</span> 
+        <a href="mailto:janureddyjahnavireddy4@gmail.com">
+            janureddyjahnavireddy4@gmail.com
+        </a>
+    </p>
+
+    <p><span>GitHub:</span> 
+        <a href="https://github.com/maraka-jahnavi">
+            https://github.com/maraka-jahnavi
+        </a>
+    </p>
+
+    <p><span>LinkedIn:</span> 
+        <a href="https://www.linkedin.com/in/jahnavi-reddy-maraka-9ba45234a">
+            https://www.linkedin.com/in/jahnavi-reddy-maraka-9ba45234a
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 My Portfolio</p>
+</footer>
+
+</body>
+</html>
